@@ -1,2 +1,6 @@
 heloo world   this merge conflict example:
 :wqiiiiiiiiiiikkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkr
+
+:wq this is new line
+
+
