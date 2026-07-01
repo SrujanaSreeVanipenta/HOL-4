@@ -1,2 +1,3 @@
 heloo world   this merge conflict example:
-:wq 
+:wq this is new line
+
