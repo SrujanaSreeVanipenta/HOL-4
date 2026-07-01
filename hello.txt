@@ -1,0 +1,2 @@
+heloo world   this merge conflict example:
+:wq 
